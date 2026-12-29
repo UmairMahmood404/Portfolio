@@ -913,3 +913,6 @@ main > .toolkit-section[data-page="about"] .toolkit-note {
   .neac-award-location { font-size: 9px; }
   .neac-award-place { font-size: 7px; }
 }
+
+.remit-visual{display:flex;align-items:center;justify-content:center;background:#edf3f9;overflow:hidden}
+.remit-visual svg{width:100%;max-width:360px;height:auto}
