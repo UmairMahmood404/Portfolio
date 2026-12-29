@@ -279,7 +279,7 @@ function buildSharePie(entries,total,tip,aria){
  if(!slices.length)return svg+'<circle cx="160" cy="122" r="95" fill="#edf3f9"/><text x="160" y="126" text-anchor="middle" fill="#64748b" font-size="14">No activity</text></svg>';
  for(const x of slices){
   const description=tip(x),attrs='class="channel-slice" tabindex="0" fill="'+x.color+'" data-tip="'+esc(description)+'" aria-label="'+esc(description)+'"';
-  svg+=x.share>=1-1e-12?'<circle '+attrs+' cx="160" cy="122" r="95"><title>Remittance Analytics | Portfolio demo</title></circle>':'<path '+attrs+' d="M 160 122 L '+xy(point(x.start,r))+' A 95 95 0 '+(x.share>.5?1:0)+' 1 '+xy(point(x.end,r))+' Z"><title>Remittance Analytics | Portfolio demo</title></path>';
+  svg+=x.share>=1-1e-12?'<circle '+attrs+' cx="160" cy="122" r="95"><title>'+esc(description)+'</title></circle>':'<path '+attrs+' d="M 160 122 L '+xy(point(x.start,r))+' A 95 95 0 '+(x.share>.5?1:0)+' 1 '+xy(point(x.end,r))+' Z"><title>'+esc(description)+'</title></path>';
  }
  const exterior=[[],[]];
  for(const x of slices){
